@@ -6,5 +6,5 @@
 |ADDRESS:|KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |KLE TECH UNIVERSITY |
 |EMAIL:|01fe23bee065@kletech.ac.in | 01fe23bee075@kletech.ac.in | 01fe23bee067@kletech.ac.in | 01fe23bee060@kletech.ac.in | 01fe23bee061@kletech.ac.in |
 |INTEREST:| BADMINTON , CHESS | GAMING , ADVENTURE | BADMINTON  | CODING | PROGRAMMING |
-|SPECIAL SKILLS:| 
+|SPECIAL SKILLS:| - | - | - | - | - |
 |GITHUB :| AABIRSAHA09112004 | shreyu369 | Akashkle37 | HarshitaShellikeri | Shraavya7 |
