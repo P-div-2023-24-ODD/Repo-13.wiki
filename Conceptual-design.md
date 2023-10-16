@@ -1,0 +1,22 @@
+### Activity 2.1
+| Sl no. | Function from user perspective |   
+|--------|--------------------------------|
+|1|Cutting of papers|
+|2|Weight of the machine|
+|3|Time required to cut the paper|
+|4|Size of the machine|
+|5|Additional features of the machines|
+
+|Sl.no | Functions from designers perspectives|
+|------|---------------------------------------|
+|1|Cutting of multiple papers at a time|
+|2|Giving alerts after papers are empty|
+|3|Machine should have touch screen|
+|4|cutting different shapes of the papers at a time|
+|5|Auto turn off when interference of things other then paper occurs|
+|6|Blade cutting model for the machine|
+|7|It should contain jam resistance|
+|8|To check status checking capacity|
+
+## Activity 2.2
+### FUNCTION TREE
