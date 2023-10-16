@@ -20,3 +20,4 @@
 
 ## Activity 2.2
 ### FUNCTION TREE
+|![IMG_20231015_202003](https://github.com/P-div-2023-24-ODD/Repo-13/assets/146164706/fae9d38c-3065-41d4-810e-250dde41ad0f)|
